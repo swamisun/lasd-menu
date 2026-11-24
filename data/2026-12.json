@@ -1,0 +1,1661 @@
+{
+  "month": "2026-12",
+  "fetched_at": "2026-11-23T18:06:02-08:00",
+  "sources": [
+    {
+      "url": "https://files.smartsites.parentsquare.com/9655/december_2026_breakfast_menu__allergens.pdf",
+      "meal": "BF",
+      "levels": [
+        "E",
+        "M"
+      ]
+    },
+    {
+      "url": "https://files.smartsites.parentsquare.com/9655/december_2026_elementary_lunch_menu__allergens.pdf",
+      "meal": "L",
+      "levels": [
+        "E"
+      ]
+    },
+    {
+      "url": "https://files.smartsites.parentsquare.com/9655/december_2026_jr_high_lunch_menu__allergens_list.pdf",
+      "meal": "L",
+      "levels": [
+        "M"
+      ]
+    }
+  ],
+  "days": {
+    "2026-12-01": {
+      "note": null,
+      "items": [
+        {
+          "meal": "BF",
+          "name": "Denver Scramble Burrito",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Milk",
+            "Pork"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "BF",
+          "name": "Banana Chocolate Chunk Scone",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Milk"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "BF",
+          "name": "Honey Bunches of Oats Cereal",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Pepperoni Rippers",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Milk",
+            "Pork",
+            "Beef",
+            "Tomato"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Pasta Primavera",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Milk"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Tuna Sandwich",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Fish",
+            "Sesame"
+          ],
+          "levels": [
+            "E"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Vegan Spanish Beans w/ Cilantro Lime Rice",
+          "diet": "Vegan/GF",
+          "allergens": [
+            "Tomato"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Sloppy Joe",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Beef",
+            "Tomato"
+          ],
+          "levels": [
+            "M"
+          ]
+        }
+      ]
+    },
+    "2026-12-02": {
+      "note": null,
+      "items": [
+        {
+          "meal": "BF",
+          "name": "Southwest Breakfast Burrito",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Egg",
+            "Milk",
+            "Wheat",
+            "Soy"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "BF",
+          "name": "Pan de Elote",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Milk"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "BF",
+          "name": "Marshmallow Mateys",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Pork (gelatin)"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Teriyaki Chicken w/ Rice & Veggies",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Milk",
+            "Chicken",
+            "Sesame"
+          ],
+          "levels": [
+            "E"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Chicken Tenders w/ Rice Pilaf",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Chicken"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Veggieburger",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Milk",
+            "Soy"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Vegan Red Beans & Rice",
+          "diet": "Vegan/GF",
+          "allergens": [
+            "Tomato"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Turkey & Cheese Sandwich",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Milk",
+            "Turkey",
+            "Sesame"
+          ],
+          "levels": [
+            "M"
+          ]
+        }
+      ]
+    },
+    "2026-12-03": {
+      "note": null,
+      "items": [
+        {
+          "meal": "BF",
+          "name": "Cherry Frudel",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Milk"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "BF",
+          "name": "Vanilla Concha",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Milk"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "BF",
+          "name": "Honey Scooters",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Penne w/ Beef Meatsauce",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Egg",
+            "Beef",
+            "Milk",
+            "Tomato",
+            "Soy"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "BBQ Chicken Sandwich",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Milk",
+            "Chicken",
+            "Tomato",
+            "Sesame"
+          ],
+          "levels": [
+            "E"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Broccoli Cheddar Potato Bowl w/ Roll",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Milk",
+            "Sesame"
+          ],
+          "levels": [
+            "E"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Vegan 3 Bean Chili w/ Tortilla Chips",
+          "diet": "Vegan/GF",
+          "allergens": [
+            "Tomato"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Chicken Bacon Ranch Salad w/ Roll",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Milk",
+            "Pork",
+            "Chicken",
+            "Tomato",
+            "Sesame"
+          ],
+          "levels": [
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Veggie Sushi Bowl",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Sesame"
+          ],
+          "levels": [
+            "M"
+          ]
+        }
+      ]
+    },
+    "2026-12-04": {
+      "note": null,
+      "items": [
+        {
+          "meal": "BF",
+          "name": "Egg & Cheese Burrito",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Milk"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "BF",
+          "name": "Cinnamon Crumble",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Milk"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "BF",
+          "name": "Honey Bunches of Oats Cereal",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Cheese Pizza",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Milk",
+            "Tomato"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Pepperoni Pizza",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Milk",
+            "Beef",
+            "Tomato",
+            "Turkey"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Chicken Caesar Wrap",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Egg",
+            "Milk",
+            "Chicken"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Vegan Fried Rice",
+          "diet": "Vegan/GF",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Sesame"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        }
+      ]
+    },
+    "2026-12-07": {
+      "note": null,
+      "items": [
+        {
+          "meal": "BF",
+          "name": "Melted Cheese Bagel",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Milk",
+            "Sesame"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "BF",
+          "name": "Double Chocolate Muffin Top",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Milk"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "BF",
+          "name": "Marshmallow Mateys",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Pork (gelatin)"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Hamburger",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Beef",
+            "Sesame"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Cheesy Rippers w/ Marinara Sauce",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Milk",
+            "Tomato"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Pasta w/ Marinara & Mozzarella Cheese",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Egg",
+            "Milk",
+            "Tomato"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Vegan Bean Burrito Bowl",
+          "diet": "Vegan/GF",
+          "allergens": [
+            "Tomato"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        }
+      ]
+    },
+    "2026-12-08": {
+      "note": null,
+      "items": [
+        {
+          "meal": "BF",
+          "name": "Egg & Cheese Burrito",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Milk"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "BF",
+          "name": "Pan de Elote",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Milk"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "BF",
+          "name": "Honey Scooters Cereal",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Greek Chicken w/ Rice Pilaf",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Milk",
+            "Chicken"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Veggie Chow Mein",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Sesame"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Italian Deli Grinder",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Milk",
+            "Chicken",
+            "Tomato",
+            "Sesame"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Vegan Chickpea Tikka Masala",
+          "diet": "Vegan/GF",
+          "allergens": [
+            "Tomato"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        }
+      ]
+    },
+    "2026-12-09": {
+      "note": null,
+      "items": [
+        {
+          "meal": "BF",
+          "name": "Glazed Donut Holes",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Milk"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "BF",
+          "name": "Cinnamon Crumble",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Milk"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "BF",
+          "name": "Honey Bunches of Oats Cereal",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Chicken Fajita Bowl",
+          "diet": "",
+          "allergens": [
+            "Soy",
+            "Chicken",
+            "Tomato"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Grilled Cheese",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Milk"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Yogurt Berry Parfait w/ Muffin",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Egg",
+            "Milk",
+            "Soy"
+          ],
+          "levels": [
+            "E"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "MYO Vegan Tacos",
+          "diet": "Vegan/GF",
+          "allergens": [
+            "Tomato"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Athenian Chicken Salad w/ Rice Pilaf",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Milk",
+            "Chicken",
+            "Tomato"
+          ],
+          "levels": [
+            "M"
+          ]
+        }
+      ]
+    },
+    "2026-12-10": {
+      "note": null,
+      "items": [
+        {
+          "meal": "BF",
+          "name": "French Toast Sticks",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Milk"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "BF",
+          "name": "Chocolate Chip Muffin",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Egg",
+            "Wheat",
+            "Milk",
+            "Soy"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "BF",
+          "name": "Cinnamon Toasters Cereal",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Chicken Drumstick & Mashed Potatoes",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Milk",
+            "Chicken"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Sloppy Joe",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Beef",
+            "Tomato"
+          ],
+          "levels": [
+            "E"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Greek Chickpea Pasta Salad",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Egg",
+            "Milk"
+          ],
+          "levels": [
+            "E"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Vegan Fried Rice",
+          "diet": "Vegan/GF",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Sesame"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Mac & Cheese & Mashed Potatoes",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Milk"
+          ],
+          "levels": [
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Teriyaki Chicken Sushi Bowl",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Milk",
+            "Chicken",
+            "Sesame"
+          ],
+          "levels": [
+            "M"
+          ]
+        }
+      ]
+    },
+    "2026-12-11": {
+      "note": null,
+      "items": [
+        {
+          "meal": "BF",
+          "name": "Scrambled Eggs w/ Biscuit",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Milk",
+            "Sesame"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "BF",
+          "name": "Chocolate Concha",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Milk"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "BF",
+          "name": "Honey Scooters Cereal",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Pepperoni Pizza",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Milk",
+            "Beef",
+            "Tomato",
+            "Turkey"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Cheese Pizza",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Milk",
+            "Tomato"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Chicken Caesar Salad w/ Dinner Roll",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Milk",
+            "Chicken",
+            "Sesame"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Vegan Bean Burrito Bowl",
+          "diet": "Vegan/GF",
+          "allergens": [
+            "Tomato"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        }
+      ]
+    },
+    "2026-12-14": {
+      "note": null,
+      "items": [
+        {
+          "meal": "BF",
+          "name": "French Toast Sticks",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Milk"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "BF",
+          "name": "Vanilla Concha",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Milk"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "BF",
+          "name": "Honey Bunches of Oats Cereal",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Chicken Burrito",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Milk",
+            "Chicken",
+            "Tomato"
+          ],
+          "levels": [
+            "E"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Pasta w/ Olive Oil & Parmesan",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Egg",
+            "Milk"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Yogurt Berry Parfait w/ Muffin",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Egg",
+            "Milk",
+            "Soy"
+          ],
+          "levels": [
+            "E"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Vegan Chickpea Tikka Masala",
+          "diet": "Vegan/GF",
+          "allergens": [
+            "Tomato"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Taco Nada",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Milk",
+            "Turkey"
+          ],
+          "levels": [
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Confetti Bean & Rice Salad",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Tomato"
+          ],
+          "levels": [
+            "M"
+          ]
+        }
+      ]
+    },
+    "2026-12-15": {
+      "note": null,
+      "items": [
+        {
+          "meal": "BF",
+          "name": "Pancake Bites w/ Syrup",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Milk"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "BF",
+          "name": "Double Chocolate Muffin Top",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Milk"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "BF",
+          "name": "Cinnamon Toasters Cereal",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Chicken Fried Rice",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Chicken",
+            "Sesame"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Spicy Chicken Tenders w/ Pasta",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Milk",
+            "Chicken"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Egg Salad Sandwich",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Sesame"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "MYO Vegan Tacos",
+          "diet": "Vegan/GF",
+          "allergens": [
+            "Tomato"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        }
+      ]
+    },
+    "2026-12-16": {
+      "note": null,
+      "items": [
+        {
+          "meal": "BF",
+          "name": "Southwest Breakfast Burrito",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Egg",
+            "Milk",
+            "Wheat",
+            "Soy"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "BF",
+          "name": "Chocolate Chip Muffin",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Egg",
+            "Wheat",
+            "Milk",
+            "Soy"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "BF",
+          "name": "Honey Scooters",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Cheeseburger",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Milk",
+            "Beef",
+            "Sesame"
+          ],
+          "levels": [
+            "E"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Cheesy Veggie Pasta",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Egg",
+            "Milk",
+            "Tomato"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Chicken Caesar Wrap",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Egg",
+            "Milk",
+            "Chicken"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Vegan Pinto Pozole w/ Tortilla Chips",
+          "diet": "Vegan/GF",
+          "allergens": [
+            "Tomato"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Beef Taco Stick",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Beef",
+            "Tomato"
+          ],
+          "levels": [
+            "M"
+          ]
+        }
+      ]
+    },
+    "2026-12-17": {
+      "note": null,
+      "items": [
+        {
+          "meal": "BF",
+          "name": "Melted Cheese Bagel",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Milk",
+            "Sesame"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "BF",
+          "name": "Pan de Elote",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Milk"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "BF",
+          "name": "Honey Bunches of Oats",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Pepperoni Rippers",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Milk",
+            "Pork",
+            "Beef",
+            "Tomato"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Mac & Cheese",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Milk"
+          ],
+          "levels": [
+            "E"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Cheese Wrapadilla",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Milk"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Vegan Spanish Beans w/ Cilantro Rice",
+          "diet": "Vegan/GF",
+          "allergens": [
+            "Tomato"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Chicken Caesar Salad w/ Dinner Roll",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Milk",
+            "Chicken",
+            "Sesame"
+          ],
+          "levels": [
+            "M"
+          ]
+        }
+      ]
+    },
+    "2026-12-18": {
+      "note": null,
+      "items": [
+        {
+          "meal": "BF",
+          "name": "Apple Cinnamon Frudel",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Milk"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "BF",
+          "name": "Chocolate Swirl",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Egg",
+            "Milk"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "BF",
+          "name": "Marshmallow Mateys",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Pork (gelatin)"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Pepperoni Pizza",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Milk",
+            "Beef",
+            "Tomato",
+            "Turkey"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Cheese Pizza",
+          "diet": "Vegetarian",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Milk",
+            "Tomato"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Turkey & Cheese Sandwich",
+          "diet": "",
+          "allergens": [
+            "Wheat",
+            "Soy",
+            "Milk",
+            "Turkey",
+            "Sesame"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "meal": "L",
+          "name": "Vegan Red Beans & Rice",
+          "diet": "Vegan/GF",
+          "allergens": [
+            "Tomato"
+          ],
+          "levels": [
+            "E",
+            "M"
+          ]
+        }
+      ]
+    }
+  }
+}

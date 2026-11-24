@@ -12,7 +12,7 @@ SUMMARY:🧇 Pancake Bites w/ Syrup · 🧇 Chocolate Chip Muffin · 🧇
  Cinnamon Toasters Cereal
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-02-bf@lasd-menu.swamisun
 CATEGORIES:Breakfast
 DESCRIPTION:🧇 Pancake Bites w/ Syrup: Wheat\, Soy\, Egg\, Milk\n🧇 Ch
@@ -38,7 +38,7 @@ SUMMARY:🍽️ 3 Cheese Quesadilla · 🍽️ Vegan Fried Rice 🥗 ·
  🍽️ Vegan Pinto Pozole w/ Tortilla Chips 🥗🅴
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-02-l@lasd-menu.swamisun
 CATEGORIES:Lunch
 DESCRIPTION:🍽️ 3 Cheese Quesadilla: Wheat\, Soy\, Milk\n🍽️ Vegan
@@ -64,7 +64,7 @@ SUMMARY:🧇 Banana Chocolate Chunk Scone · 🧇 Honey Bunches of Oats Ce
  real
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-03-bf@lasd-menu.swamisun
 CATEGORIES:Breakfast
 DESCRIPTION:🧇 Banana Chocolate Chunk Scone: Wheat\, Soy\, Egg\, Milk\n
@@ -89,7 +89,7 @@ SUMMARY:🍽️ Pasta Primavera · 🍽️ Vegan Spanish Beans w/ Cilantro
   Lime Rice 🥗
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-03-l@lasd-menu.swamisun
 CATEGORIES:Lunch
 DESCRIPTION:🍽️ Pasta Primavera: Wheat\, Soy\, Egg\, Milk\n🍽️ Veg
@@ -114,7 +114,7 @@ SUMMARY:🧇 Southwest Breakfast Burrito · 🧇 Peach Yogurt w/ Mini Muff
  in
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-04-bf@lasd-menu.swamisun
 CATEGORIES:Breakfast
 DESCRIPTION:🧇 Southwest Breakfast Burrito: Egg\, Milk\, Wheat\, Soy\n
@@ -138,7 +138,7 @@ BEGIN:VEVENT
 SUMMARY:🍽️ Veggieburger · 🍽️ Vegan Red Beans & Rice 🥗
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-04-l@lasd-menu.swamisun
 CATEGORIES:Lunch
 DESCRIPTION:🍽️ Veggieburger: Wheat\, Milk\, Soy\n🍽️ Vegan Red Be
@@ -162,7 +162,7 @@ BEGIN:VEVENT
 SUMMARY:🧇 Cherry Frudel · 🧇 Vanilla Concha · 🧇 Honey Scooters
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-05-bf@lasd-menu.swamisun
 CATEGORIES:Breakfast
 DESCRIPTION:🧇 Cherry Frudel: Wheat\, Soy\, Egg\, Milk\n🧇 Vanilla Con
@@ -187,7 +187,7 @@ SUMMARY:🍽️ Broccoli Cheddar Potato Bowl w/ Roll · 🍽️ Vegan 3 Be
  an Chili w/ Tortilla Chips 🥗
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-05-l@lasd-menu.swamisun
 CATEGORIES:Lunch
 DESCRIPTION:🍽️ Broccoli Cheddar Potato Bowl w/ Roll: Wheat\, Soy\, Eg
@@ -213,7 +213,7 @@ SUMMARY:🧇 Egg & Cheese Burrito · 🧇 Cinnamon Crumble · 🧇 Honey B
  unches of Oats Cereal
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-06-bf@lasd-menu.swamisun
 CATEGORIES:Breakfast
 DESCRIPTION:🧇 Egg & Cheese Burrito: Wheat\, Soy\, Egg\, Milk\n🧇 Cinn
@@ -239,7 +239,7 @@ SUMMARY:🍽️ Cheese Pizza · 🍽️ Vegan Fried Rice 🥗 · 🍽️ Y
  ogurt Berry Parfait w/ Muffin 🅼
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-06-l@lasd-menu.swamisun
 CATEGORIES:Lunch
 DESCRIPTION:🍽️ Cheese Pizza: Wheat\, Soy\, Milk\, Tomato\n🍽️ Veg
@@ -265,7 +265,7 @@ SUMMARY:🧇 Melted Cheese Bagel · 🧇 String Cheese w/ Mini Chocolate C
  hip Muffin
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-09-bf@lasd-menu.swamisun
 CATEGORIES:Breakfast
 DESCRIPTION:🧇 Melted Cheese Bagel: Wheat\, Soy\, Milk\, Sesame\n🧇 St
@@ -290,7 +290,7 @@ SUMMARY:🍽️ Pasta w/ Marinara & Mozzarella Cheese · 🍽️ Vegan Bea
  n Burrito Bowl 🥗
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-09-l@lasd-menu.swamisun
 CATEGORIES:Lunch
 DESCRIPTION:🍽️ Pasta w/ Marinara & Mozzarella Cheese: Wheat\, Egg\, M
@@ -315,7 +315,7 @@ SUMMARY:🧇 Egg & Cheese Burrito · 🧇 Pan de Elote · 🧇 Honey Scoot
  ers Cereal
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-10-bf@lasd-menu.swamisun
 CATEGORIES:Breakfast
 DESCRIPTION:🧇 Egg & Cheese Burrito: Wheat\, Soy\, Egg\, Milk\n🧇 Pan 
@@ -341,7 +341,7 @@ SUMMARY:🍽️ Cheese Wrapadilla · 🍽️ Sbj Sammie 🥗🅴 · 🍽
  ️ Vegan Chickpea Tikka Masala 🥗
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-10-l@lasd-menu.swamisun
 CATEGORIES:Lunch
 DESCRIPTION:🍽️ Cheese Wrapadilla: Wheat\, Milk\n🍽️ Sbj Sammie 
@@ -367,7 +367,7 @@ SUMMARY:🧇 French Toast Sticks · 🧇 Blueberry Muffin · 🧇 Cinnamon
   Toasters Cereal
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-12-bf@lasd-menu.swamisun
 CATEGORIES:Breakfast
 DESCRIPTION:🧇 French Toast Sticks: Wheat\, Soy\, Egg\, Milk\n🧇 Blueb
@@ -393,7 +393,7 @@ SUMMARY:🍽️ Egg Salad Sandwich 🅴 · 🍽️ Vegan Fried Rice 🥗
  · 🍽️ Bean & Cheese Burrito 🅼
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-12-l@lasd-menu.swamisun
 CATEGORIES:Lunch
 DESCRIPTION:🍽️ Egg Salad Sandwich 🅴: Wheat\, Soy\, Egg\, Sesame\n
@@ -419,7 +419,7 @@ SUMMARY:🧇 Scrambled Eggs w/ Biscuit · 🧇 Chocolate Concha · 🧇 Ho
  ney Scooters Cereal
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-13-bf@lasd-menu.swamisun
 CATEGORIES:Breakfast
 DESCRIPTION:🧇 Scrambled Eggs w/ Biscuit: Wheat\, Soy\, Egg\, Milk\, Ses
@@ -444,7 +444,7 @@ BEGIN:VEVENT
 SUMMARY:🍽️ Cheese Pizza · 🍽️ Vegan Bean Burrito Bowl 🥗
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-13-l@lasd-menu.swamisun
 CATEGORIES:Lunch
 DESCRIPTION:🍽️ Cheese Pizza: Wheat\, Soy\, Milk\, Tomato\n🍽️ Veg
@@ -469,7 +469,7 @@ SUMMARY:🧇 French Toast Sticks · 🧇 Banana Muffin · 🧇 Honey Bunch
  es of Oats Cereal
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-16-bf@lasd-menu.swamisun
 CATEGORIES:Breakfast
 DESCRIPTION:🧇 French Toast Sticks: Wheat\, Soy\, Egg\, Milk\n🧇 Banan
@@ -495,7 +495,7 @@ SUMMARY:🍽️ Curry Fried Rice · 🍽️ Vegan Chickpea Tikka Masala
  🥗
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-16-l@lasd-menu.swamisun
 CATEGORIES:Lunch
 DESCRIPTION:🍽️ Curry Fried Rice: Wheat\, Soy\, Egg\, Sesame\n🍽️ 
@@ -520,7 +520,7 @@ SUMMARY:🧇 Melted Cheese Bagel · 🧇 Vanilla Concha · 🧇 Cinnamon T
  oasters Cereal
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-17-bf@lasd-menu.swamisun
 CATEGORIES:Breakfast
 DESCRIPTION:🧇 Melted Cheese Bagel: Wheat\, Soy\, Milk\, Sesame\n🧇 Va
@@ -546,7 +546,7 @@ SUMMARY:🍽️ Veggie Chow Mein · 🍽️ MYO Vegan Tacos 🥗 · 🍽
  ️ Teriyaki Chicken Sushi Bowl 🅼
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-17-l@lasd-menu.swamisun
 CATEGORIES:Lunch
 DESCRIPTION:🍽️ Veggie Chow Mein: Wheat\, Soy\, Egg\, Sesame\n🍽️ 
@@ -572,7 +572,7 @@ SUMMARY:🧇 Pancake Bites w/ Syrup · 🧇 Pan de Elote · 🧇 Honey Sco
  oters
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-18-bf@lasd-menu.swamisun
 CATEGORIES:Breakfast
 DESCRIPTION:🧇 Pancake Bites w/ Syrup: Wheat\, Soy\, Egg\, Milk\n🧇 Pa
@@ -597,7 +597,7 @@ SUMMARY:🍽️ Cheesy Veggie Pasta · 🍽️ Vegan Pinto Pozole w/ Torti
  lla Chips 🥗 · 🍽️ Chicken Pesto Wrap 🅼
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-18-l@lasd-menu.swamisun
 CATEGORIES:Lunch
 DESCRIPTION:🍽️ Cheesy Veggie Pasta: Wheat\, Egg\, Milk\, Tomato\n🍽
@@ -623,7 +623,7 @@ SUMMARY:🧇 Southwest Breakfast Burrito · 🧇 Chocolate Chip Muffin ·
  🧇 Honey Bunches of Oats
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-19-bf@lasd-menu.swamisun
 CATEGORIES:Breakfast
 DESCRIPTION:🧇 Southwest Breakfast Burrito: Egg\, Milk\, Wheat\, Soy\n
@@ -649,7 +649,7 @@ SUMMARY:🍽️ Cheese Wrapadilla 🅴 · 🍽️ Vegan Spanish Beans w/ C
  ilantro Rice 🥗
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-19-l@lasd-menu.swamisun
 CATEGORIES:Lunch
 DESCRIPTION:🍽️ Cheese Wrapadilla 🅴: Wheat\, Milk\n🍽️ Vegan Sp
@@ -673,7 +673,7 @@ BEGIN:VEVENT
 SUMMARY:🧇 Scrambled Eggs w/ Biscuit · 🧇 Chocolate Swirl
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-20-bf@lasd-menu.swamisun
 CATEGORIES:Breakfast
 DESCRIPTION:🧇 Scrambled Eggs w/ Biscuit: Wheat\, Soy\, Egg\, Milk\, Ses
@@ -697,7 +697,7 @@ BEGIN:VEVENT
 SUMMARY:🍽️ Cheese Pizza · 🍽️ Vegan Red Beans & Rice 🥗
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-20-l@lasd-menu.swamisun
 CATEGORIES:Lunch
 DESCRIPTION:🍽️ Cheese Pizza: Wheat\, Soy\, Milk\, Tomato\n🍽️ Veg
@@ -722,7 +722,7 @@ SUMMARY:🍽️ 3 Cheese Quesadilla 🅼 · 🍽️ Vegetarian Picnic Box
  🅼 · 🍽️ Vegan Fried Rice 🥗🅼
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-23-l@lasd-menu.swamisun
 CATEGORIES:Lunch
 DESCRIPTION:🍽️ 3 Cheese Quesadilla 🅼: Wheat\, Soy\, Milk\n🍽️ 
@@ -747,7 +747,7 @@ BEGIN:VEVENT
 SUMMARY:🧇 Cinnamon Toasters Cereal
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-30-bf@lasd-menu.swamisun
 CATEGORIES:Breakfast
 DESCRIPTION:🧇 Cinnamon Toasters Cereal: Wheat\, Soy
@@ -769,7 +769,7 @@ SUMMARY:🍽️ 3 Cheese Quesadilla 🅴 · 🍽️ Vegetarian Picnic Box
  🅴 · 🍽️ Vegan Pinto Pozole w/ Tortilla Chips 🥗🅴
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
-DTSTAMP:20261102T230357Z
+DTSTAMP:20261124T020602Z
 UID:2026-11-30-l@lasd-menu.swamisun
 CATEGORIES:Lunch
 DESCRIPTION:🍽️ 3 Cheese Quesadilla 🅴: Wheat\, Soy\, Milk\n🍽️ 
@@ -789,6 +789,715 @@ ACTION:DISPLAY
 DESCRIPTION:Lunch Mon Nov 30: 🍽️ 3 Cheese Quesadilla 🅴 · 🍽️ 
  Vegetarian Picnic Box 🅴 · 🍽️ Vegan Pinto Pozole w/ Tortilla Chips
   🥗🅴
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🧇 Banana Chocolate Chunk Scone · 🧇 Honey Bunches of Oats Ce
+ real
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+DTSTAMP:20261124T020602Z
+UID:2026-12-01-bf@lasd-menu.swamisun
+CATEGORIES:Breakfast
+DESCRIPTION:🧇 Banana Chocolate Chunk Scone: Wheat\, Soy\, Egg\, Milk\n
+ 🧇 Honey Bunches of Oats Cereal: Wheat
+TRANSP:TRANSPARENT
+URL:https://www.lasdschools.org/menus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast Tue Dec 1: 🧇 Banana Chocolate Chunk Scone · 🧇
+  Honey Bunches of Oats Cereal
+TRIGGER:-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast Tue Dec 1: 🧇 Banana Chocolate Chunk Scone · 🧇
+  Honey Bunches of Oats Cereal
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🍽️ Pasta Primavera · 🍽️ Vegan Spanish Beans w/ Cilantro
+  Lime Rice 🥗
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+DTSTAMP:20261124T020602Z
+UID:2026-12-01-l@lasd-menu.swamisun
+CATEGORIES:Lunch
+DESCRIPTION:🍽️ Pasta Primavera: Wheat\, Soy\, Egg\, Milk\n🍽️ Veg
+ an Spanish Beans w/ Cilantro Lime Rice 🥗: Tomato
+TRANSP:TRANSPARENT
+URL:https://www.lasdschools.org/menus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunch Tue Dec 1: 🍽️ Pasta Primavera · 🍽️ Vegan Span
+ ish Beans w/ Cilantro Lime Rice 🥗
+TRIGGER:-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunch Tue Dec 1: 🍽️ Pasta Primavera · 🍽️ Vegan Span
+ ish Beans w/ Cilantro Lime Rice 🥗
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🧇 Southwest Breakfast Burrito · 🧇 Pan de Elote
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+DTSTAMP:20261124T020602Z
+UID:2026-12-02-bf@lasd-menu.swamisun
+CATEGORIES:Breakfast
+DESCRIPTION:🧇 Southwest Breakfast Burrito: Egg\, Milk\, Wheat\, Soy\n
+ 🧇 Pan de Elote: Wheat\, Soy\, Egg\, Milk
+TRANSP:TRANSPARENT
+URL:https://www.lasdschools.org/menus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast Wed Dec 2: 🧇 Southwest Breakfast Burrito · 🧇 
+ Pan de Elote
+TRIGGER:-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast Wed Dec 2: 🧇 Southwest Breakfast Burrito · 🧇 
+ Pan de Elote
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🍽️ Veggieburger · 🍽️ Vegan Red Beans & Rice 🥗
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+DTSTAMP:20261124T020602Z
+UID:2026-12-02-l@lasd-menu.swamisun
+CATEGORIES:Lunch
+DESCRIPTION:🍽️ Veggieburger: Wheat\, Milk\, Soy\n🍽️ Vegan Red Be
+ ans & Rice 🥗: Tomato
+TRANSP:TRANSPARENT
+URL:https://www.lasdschools.org/menus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunch Wed Dec 2: 🍽️ Veggieburger · 🍽️ Vegan Red Bea
+ ns & Rice 🥗
+TRIGGER:-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunch Wed Dec 2: 🍽️ Veggieburger · 🍽️ Vegan Red Bea
+ ns & Rice 🥗
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🧇 Cherry Frudel · 🧇 Vanilla Concha · 🧇 Honey Scooters
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+DTSTAMP:20261124T020602Z
+UID:2026-12-03-bf@lasd-menu.swamisun
+CATEGORIES:Breakfast
+DESCRIPTION:🧇 Cherry Frudel: Wheat\, Soy\, Egg\, Milk\n🧇 Vanilla Con
+ cha: Wheat\, Soy\, Egg\, Milk\n🧇 Honey Scooters: Wheat
+TRANSP:TRANSPARENT
+URL:https://www.lasdschools.org/menus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast Thu Dec 3: 🧇 Cherry Frudel · 🧇 Vanilla Concha
+  · 🧇 Honey Scooters
+TRIGGER:-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast Thu Dec 3: 🧇 Cherry Frudel · 🧇 Vanilla Concha
+  · 🧇 Honey Scooters
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🍽️ Broccoli Cheddar Potato Bowl w/ Roll 🅴 · 🍽️ Vegan
+  3 Bean Chili w/ Tortilla Chips 🥗
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+DTSTAMP:20261124T020602Z
+UID:2026-12-03-l@lasd-menu.swamisun
+CATEGORIES:Lunch
+DESCRIPTION:🍽️ Broccoli Cheddar Potato Bowl w/ Roll 🅴: Wheat\, Soy
+ \, Egg\, Milk\, Sesame\n🍽️ Vegan 3 Bean Chili w/ Tortilla Chips 🥗:
+  Tomato
+TRANSP:TRANSPARENT
+URL:https://www.lasdschools.org/menus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunch Thu Dec 3: 🍽️ Broccoli Cheddar Potato Bowl w/ Roll 
+ 🅴 · 🍽️ Vegan 3 Bean Chili w/ Tortilla Chips 🥗
+TRIGGER:-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunch Thu Dec 3: 🍽️ Broccoli Cheddar Potato Bowl w/ Roll 
+ 🅴 · 🍽️ Vegan 3 Bean Chili w/ Tortilla Chips 🥗
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🧇 Egg & Cheese Burrito · 🧇 Cinnamon Crumble · 🧇 Honey B
+ unches of Oats Cereal
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+DTSTAMP:20261124T020602Z
+UID:2026-12-04-bf@lasd-menu.swamisun
+CATEGORIES:Breakfast
+DESCRIPTION:🧇 Egg & Cheese Burrito: Wheat\, Soy\, Egg\, Milk\n🧇 Cinn
+ amon Crumble: Wheat\, Soy\, Egg\, Milk\n🧇 Honey Bunches of Oats Cereal:
+  Wheat
+TRANSP:TRANSPARENT
+URL:https://www.lasdschools.org/menus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast Fri Dec 4: 🧇 Egg & Cheese Burrito · 🧇 Cinnamo
+ n Crumble · 🧇 Honey Bunches of Oats Cereal
+TRIGGER:-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast Fri Dec 4: 🧇 Egg & Cheese Burrito · 🧇 Cinnamo
+ n Crumble · 🧇 Honey Bunches of Oats Cereal
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🍽️ Cheese Pizza · 🍽️ Vegan Fried Rice 🥗
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+DTSTAMP:20261124T020602Z
+UID:2026-12-04-l@lasd-menu.swamisun
+CATEGORIES:Lunch
+DESCRIPTION:🍽️ Cheese Pizza: Wheat\, Soy\, Milk\, Tomato\n🍽️ Veg
+ an Fried Rice 🥗: Wheat\, Soy\, Sesame
+TRANSP:TRANSPARENT
+URL:https://www.lasdschools.org/menus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunch Fri Dec 4: 🍽️ Cheese Pizza · 🍽️ Vegan Fried R
+ ice 🥗
+TRIGGER:-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunch Fri Dec 4: 🍽️ Cheese Pizza · 🍽️ Vegan Fried R
+ ice 🥗
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🧇 Melted Cheese Bagel · 🧇 Double Chocolate Muffin Top
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+DTSTAMP:20261124T020602Z
+UID:2026-12-07-bf@lasd-menu.swamisun
+CATEGORIES:Breakfast
+DESCRIPTION:🧇 Melted Cheese Bagel: Wheat\, Soy\, Milk\, Sesame\n🧇 Do
+ uble Chocolate Muffin Top: Wheat\, Soy\, Egg\, Milk
+TRANSP:TRANSPARENT
+URL:https://www.lasdschools.org/menus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast Mon Dec 7: 🧇 Melted Cheese Bagel · 🧇 Double C
+ hocolate Muffin Top
+TRIGGER:-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast Mon Dec 7: 🧇 Melted Cheese Bagel · 🧇 Double C
+ hocolate Muffin Top
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🍽️ Cheesy Rippers w/ Marinara Sauce · 🍽️ Pasta w/ Marin
+ ara & Mozzarella Cheese · 🍽️ Vegan Bean Burrito Bowl 🥗
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+DTSTAMP:20261124T020602Z
+UID:2026-12-07-l@lasd-menu.swamisun
+CATEGORIES:Lunch
+DESCRIPTION:🍽️ Cheesy Rippers w/ Marinara Sauce: Wheat\, Soy\, Milk\,
+  Tomato\n🍽️ Pasta w/ Marinara & Mozzarella Cheese: Wheat\, Egg\, Milk
+ \, Tomato\n🍽️ Vegan Bean Burrito Bowl 🥗: Tomato
+TRANSP:TRANSPARENT
+URL:https://www.lasdschools.org/menus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunch Mon Dec 7: 🍽️ Cheesy Rippers w/ Marinara Sauce · 
+ 🍽️ Pasta w/ Marinara & Mozzarella Cheese · 🍽️ Vegan Bean Burrit
+ o Bowl 🥗
+TRIGGER:-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunch Mon Dec 7: 🍽️ Cheesy Rippers w/ Marinara Sauce · 
+ 🍽️ Pasta w/ Marinara & Mozzarella Cheese · 🍽️ Vegan Bean Burrit
+ o Bowl 🥗
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🧇 Egg & Cheese Burrito · 🧇 Pan de Elote · 🧇 Honey Scoot
+ ers Cereal
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+DTSTAMP:20261124T020602Z
+UID:2026-12-08-bf@lasd-menu.swamisun
+CATEGORIES:Breakfast
+DESCRIPTION:🧇 Egg & Cheese Burrito: Wheat\, Soy\, Egg\, Milk\n🧇 Pan 
+ de Elote: Wheat\, Soy\, Egg\, Milk\n🧇 Honey Scooters Cereal: Wheat
+TRANSP:TRANSPARENT
+URL:https://www.lasdschools.org/menus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast Tue Dec 8: 🧇 Egg & Cheese Burrito · 🧇 Pan de 
+ Elote · 🧇 Honey Scooters Cereal
+TRIGGER:-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast Tue Dec 8: 🧇 Egg & Cheese Burrito · 🧇 Pan de 
+ Elote · 🧇 Honey Scooters Cereal
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🍽️ Veggie Chow Mein · 🍽️ Vegan Chickpea Tikka Masala 
+ 🥗
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+DTSTAMP:20261124T020602Z
+UID:2026-12-08-l@lasd-menu.swamisun
+CATEGORIES:Lunch
+DESCRIPTION:🍽️ Veggie Chow Mein: Wheat\, Soy\, Egg\, Sesame\n🍽️ 
+ Vegan Chickpea Tikka Masala 🥗: Tomato
+TRANSP:TRANSPARENT
+URL:https://www.lasdschools.org/menus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunch Tue Dec 8: 🍽️ Veggie Chow Mein · 🍽️ Vegan Chi
+ ckpea Tikka Masala 🥗
+TRIGGER:-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunch Tue Dec 8: 🍽️ Veggie Chow Mein · 🍽️ Vegan Chi
+ ckpea Tikka Masala 🥗
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🧇 Glazed Donut Holes · 🧇 Cinnamon Crumble · 🧇 Honey Bun
+ ches of Oats Cereal
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+DTSTAMP:20261124T020602Z
+UID:2026-12-09-bf@lasd-menu.swamisun
+CATEGORIES:Breakfast
+DESCRIPTION:🧇 Glazed Donut Holes: Wheat\, Soy\, Egg\, Milk\n🧇 Cinnam
+ on Crumble: Wheat\, Soy\, Egg\, Milk\n🧇 Honey Bunches of Oats Cereal: W
+ heat
+TRANSP:TRANSPARENT
+URL:https://www.lasdschools.org/menus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast Wed Dec 9: 🧇 Glazed Donut Holes · 🧇 Cinnamon 
+ Crumble · 🧇 Honey Bunches of Oats Cereal
+TRIGGER:-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast Wed Dec 9: 🧇 Glazed Donut Holes · 🧇 Cinnamon 
+ Crumble · 🧇 Honey Bunches of Oats Cereal
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🍽️ Grilled Cheese · 🍽️ Yogurt Berry Parfait w/ Muffin 
+ 🅴 · 🍽️ MYO Vegan Tacos 🥗
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+DTSTAMP:20261124T020602Z
+UID:2026-12-09-l@lasd-menu.swamisun
+CATEGORIES:Lunch
+DESCRIPTION:🍽️ Grilled Cheese: Wheat\, Soy\, Milk\n🍽️ Yogurt Ber
+ ry Parfait w/ Muffin 🅴: Wheat\, Egg\, Milk\, Soy\n🍽️ MYO Vegan Tac
+ os 🥗: Tomato
+TRANSP:TRANSPARENT
+URL:https://www.lasdschools.org/menus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunch Wed Dec 9: 🍽️ Grilled Cheese · 🍽️ Yogurt Berr
+ y Parfait w/ Muffin 🅴 · 🍽️ MYO Vegan Tacos 🥗
+TRIGGER:-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunch Wed Dec 9: 🍽️ Grilled Cheese · 🍽️ Yogurt Berr
+ y Parfait w/ Muffin 🅴 · 🍽️ MYO Vegan Tacos 🥗
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🧇 French Toast Sticks · 🧇 Chocolate Chip Muffin · 🧇 Cin
+ namon Toasters Cereal
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+DTSTAMP:20261124T020602Z
+UID:2026-12-10-bf@lasd-menu.swamisun
+CATEGORIES:Breakfast
+DESCRIPTION:🧇 French Toast Sticks: Wheat\, Soy\, Egg\, Milk\n🧇 Choco
+ late Chip Muffin: Egg\, Wheat\, Milk\, Soy\n🧇 Cinnamon Toasters Cereal:
+  Wheat\, Soy
+TRANSP:TRANSPARENT
+URL:https://www.lasdschools.org/menus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast Thu Dec 10: 🧇 French Toast Sticks · 🧇 Chocola
+ te Chip Muffin · 🧇 Cinnamon Toasters Cereal
+TRIGGER:-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast Thu Dec 10: 🧇 French Toast Sticks · 🧇 Chocola
+ te Chip Muffin · 🧇 Cinnamon Toasters Cereal
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🍽️ Greek Chickpea Pasta Salad 🅴 · 🍽️ Vegan Fried Ric
+ e 🥗
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+DTSTAMP:20261124T020602Z
+UID:2026-12-10-l@lasd-menu.swamisun
+CATEGORIES:Lunch
+DESCRIPTION:🍽️ Greek Chickpea Pasta Salad 🅴: Wheat\, Egg\, Milk\n
+ 🍽️ Vegan Fried Rice 🥗: Wheat\, Soy\, Sesame
+TRANSP:TRANSPARENT
+URL:https://www.lasdschools.org/menus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunch Thu Dec 10: 🍽️ Greek Chickpea Pasta Salad 🅴 · 
+ 🍽️ Vegan Fried Rice 🥗
+TRIGGER:-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunch Thu Dec 10: 🍽️ Greek Chickpea Pasta Salad 🅴 · 
+ 🍽️ Vegan Fried Rice 🥗
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🧇 Scrambled Eggs w/ Biscuit · 🧇 Chocolate Concha · 🧇 Ho
+ ney Scooters Cereal
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+DTSTAMP:20261124T020602Z
+UID:2026-12-11-bf@lasd-menu.swamisun
+CATEGORIES:Breakfast
+DESCRIPTION:🧇 Scrambled Eggs w/ Biscuit: Wheat\, Soy\, Egg\, Milk\, Ses
+ ame\n🧇 Chocolate Concha: Wheat\, Soy\, Egg\, Milk\n🧇 Honey Scooters 
+ Cereal: Wheat
+TRANSP:TRANSPARENT
+URL:https://www.lasdschools.org/menus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast Fri Dec 11: 🧇 Scrambled Eggs w/ Biscuit · 🧇 C
+ hocolate Concha · 🧇 Honey Scooters Cereal
+TRIGGER:-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast Fri Dec 11: 🧇 Scrambled Eggs w/ Biscuit · 🧇 C
+ hocolate Concha · 🧇 Honey Scooters Cereal
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🍽️ Cheese Pizza · 🍽️ Vegan Bean Burrito Bowl 🥗
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+DTSTAMP:20261124T020602Z
+UID:2026-12-11-l@lasd-menu.swamisun
+CATEGORIES:Lunch
+DESCRIPTION:🍽️ Cheese Pizza: Wheat\, Soy\, Milk\, Tomato\n🍽️ Veg
+ an Bean Burrito Bowl 🥗: Tomato
+TRANSP:TRANSPARENT
+URL:https://www.lasdschools.org/menus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunch Fri Dec 11: 🍽️ Cheese Pizza · 🍽️ Vegan Bean B
+ urrito Bowl 🥗
+TRIGGER:-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunch Fri Dec 11: 🍽️ Cheese Pizza · 🍽️ Vegan Bean B
+ urrito Bowl 🥗
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🧇 French Toast Sticks · 🧇 Vanilla Concha · 🧇 Honey Bunc
+ hes of Oats Cereal
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+DTSTAMP:20261124T020602Z
+UID:2026-12-14-bf@lasd-menu.swamisun
+CATEGORIES:Breakfast
+DESCRIPTION:🧇 French Toast Sticks: Wheat\, Soy\, Egg\, Milk\n🧇 Vanil
+ la Concha: Wheat\, Soy\, Egg\, Milk\n🧇 Honey Bunches of Oats Cereal: Wh
+ eat
+TRANSP:TRANSPARENT
+URL:https://www.lasdschools.org/menus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast Mon Dec 14: 🧇 French Toast Sticks · 🧇 Vanilla
+  Concha · 🧇 Honey Bunches of Oats Cereal
+TRIGGER:-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast Mon Dec 14: 🧇 French Toast Sticks · 🧇 Vanilla
+  Concha · 🧇 Honey Bunches of Oats Cereal
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🍽️ Pasta w/ Olive Oil & Parmesan · 🍽️ Yogurt Berry Parf
+ ait w/ Muffin 🅴 · 🍽️ Vegan Chickpea Tikka Masala 🥗 · 🍽️ 
+ Confetti Bean & Rice Salad 🅼
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+DTSTAMP:20261124T020602Z
+UID:2026-12-14-l@lasd-menu.swamisun
+CATEGORIES:Lunch
+DESCRIPTION:🍽️ Pasta w/ Olive Oil & Parmesan: Wheat\, Egg\, Milk\n
+ 🍽️ Yogurt Berry Parfait w/ Muffin 🅴: Wheat\, Egg\, Milk\, Soy\n
+ 🍽️ Vegan Chickpea Tikka Masala 🥗: Tomato\n🍽️ Confetti Bean & 
+ Rice Salad 🅼: Tomato
+TRANSP:TRANSPARENT
+URL:https://www.lasdschools.org/menus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunch Mon Dec 14: 🍽️ Pasta w/ Olive Oil & Parmesan · 
+ 🍽️ Yogurt Berry Parfait w/ Muffin 🅴 · 🍽️ Vegan Chickpea Tikk
+ a Masala 🥗 · 🍽️ Confetti Bean & Rice Salad 🅼
+TRIGGER:-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunch Mon Dec 14: 🍽️ Pasta w/ Olive Oil & Parmesan · 
+ 🍽️ Yogurt Berry Parfait w/ Muffin 🅴 · 🍽️ Vegan Chickpea Tikk
+ a Masala 🥗 · 🍽️ Confetti Bean & Rice Salad 🅼
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🧇 Pancake Bites w/ Syrup · 🧇 Double Chocolate Muffin Top ·
+  🧇 Cinnamon Toasters Cereal
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+DTSTAMP:20261124T020602Z
+UID:2026-12-15-bf@lasd-menu.swamisun
+CATEGORIES:Breakfast
+DESCRIPTION:🧇 Pancake Bites w/ Syrup: Wheat\, Soy\, Egg\, Milk\n🧇 Do
+ uble Chocolate Muffin Top: Wheat\, Soy\, Egg\, Milk\n🧇 Cinnamon Toaster
+ s Cereal: Wheat\, Soy
+TRANSP:TRANSPARENT
+URL:https://www.lasdschools.org/menus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast Tue Dec 15: 🧇 Pancake Bites w/ Syrup · 🧇 Doub
+ le Chocolate Muffin Top · 🧇 Cinnamon Toasters Cereal
+TRIGGER:-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast Tue Dec 15: 🧇 Pancake Bites w/ Syrup · 🧇 Doub
+ le Chocolate Muffin Top · 🧇 Cinnamon Toasters Cereal
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🍽️ Egg Salad Sandwich · 🍽️ MYO Vegan Tacos 🥗
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+DTSTAMP:20261124T020602Z
+UID:2026-12-15-l@lasd-menu.swamisun
+CATEGORIES:Lunch
+DESCRIPTION:🍽️ Egg Salad Sandwich: Wheat\, Soy\, Egg\, Sesame\n🍽
+ ️ MYO Vegan Tacos 🥗: Tomato
+TRANSP:TRANSPARENT
+URL:https://www.lasdschools.org/menus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunch Tue Dec 15: 🍽️ Egg Salad Sandwich · 🍽️ MYO Ve
+ gan Tacos 🥗
+TRIGGER:-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunch Tue Dec 15: 🍽️ Egg Salad Sandwich · 🍽️ MYO Ve
+ gan Tacos 🥗
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🧇 Southwest Breakfast Burrito · 🧇 Chocolate Chip Muffin · 
+ 🧇 Honey Scooters
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+DTSTAMP:20261124T020602Z
+UID:2026-12-16-bf@lasd-menu.swamisun
+CATEGORIES:Breakfast
+DESCRIPTION:🧇 Southwest Breakfast Burrito: Egg\, Milk\, Wheat\, Soy\n
+ 🧇 Chocolate Chip Muffin: Egg\, Wheat\, Milk\, Soy\n🧇 Honey Scooters:
+  Wheat
+TRANSP:TRANSPARENT
+URL:https://www.lasdschools.org/menus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast Wed Dec 16: 🧇 Southwest Breakfast Burrito · 🧇
+  Chocolate Chip Muffin · 🧇 Honey Scooters
+TRIGGER:-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast Wed Dec 16: 🧇 Southwest Breakfast Burrito · 🧇
+  Chocolate Chip Muffin · 🧇 Honey Scooters
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🍽️ Cheesy Veggie Pasta · 🍽️ Vegan Pinto Pozole w/ Torti
+ lla Chips 🥗
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+DTSTAMP:20261124T020602Z
+UID:2026-12-16-l@lasd-menu.swamisun
+CATEGORIES:Lunch
+DESCRIPTION:🍽️ Cheesy Veggie Pasta: Wheat\, Egg\, Milk\, Tomato\n🍽
+ ️ Vegan Pinto Pozole w/ Tortilla Chips 🥗: Tomato
+TRANSP:TRANSPARENT
+URL:https://www.lasdschools.org/menus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunch Wed Dec 16: 🍽️ Cheesy Veggie Pasta · 🍽️ Vegan
+  Pinto Pozole w/ Tortilla Chips 🥗
+TRIGGER:-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunch Wed Dec 16: 🍽️ Cheesy Veggie Pasta · 🍽️ Vegan
+  Pinto Pozole w/ Tortilla Chips 🥗
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🧇 Melted Cheese Bagel · 🧇 Pan de Elote · 🧇 Honey Bunche
+ s of Oats
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+DTSTAMP:20261124T020602Z
+UID:2026-12-17-bf@lasd-menu.swamisun
+CATEGORIES:Breakfast
+DESCRIPTION:🧇 Melted Cheese Bagel: Wheat\, Soy\, Milk\, Sesame\n🧇 Pa
+ n de Elote: Wheat\, Soy\, Egg\, Milk\n🧇 Honey Bunches of Oats: Wheat
+TRANSP:TRANSPARENT
+URL:https://www.lasdschools.org/menus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast Thu Dec 17: 🧇 Melted Cheese Bagel · 🧇 Pan de 
+ Elote · 🧇 Honey Bunches of Oats
+TRIGGER:-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast Thu Dec 17: 🧇 Melted Cheese Bagel · 🧇 Pan de 
+ Elote · 🧇 Honey Bunches of Oats
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🍽️ Mac & Cheese 🅴 · 🍽️ Cheese Wrapadilla · 🍽️ 
+ Vegan Spanish Beans w/ Cilantro Rice 🥗
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+DTSTAMP:20261124T020602Z
+UID:2026-12-17-l@lasd-menu.swamisun
+CATEGORIES:Lunch
+DESCRIPTION:🍽️ Mac & Cheese 🅴: Wheat\, Milk\n🍽️ Cheese Wrapad
+ illa: Wheat\, Soy\, Milk\n🍽️ Vegan Spanish Beans w/ Cilantro Rice 
+ 🥗: Tomato
+TRANSP:TRANSPARENT
+URL:https://www.lasdschools.org/menus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunch Thu Dec 17: 🍽️ Mac & Cheese 🅴 · 🍽️ Cheese 
+ Wrapadilla · 🍽️ Vegan Spanish Beans w/ Cilantro Rice 🥗
+TRIGGER:-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunch Thu Dec 17: 🍽️ Mac & Cheese 🅴 · 🍽️ Cheese 
+ Wrapadilla · 🍽️ Vegan Spanish Beans w/ Cilantro Rice 🥗
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🧇 Apple Cinnamon Frudel · 🧇 Chocolate Swirl
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+DTSTAMP:20261124T020602Z
+UID:2026-12-18-bf@lasd-menu.swamisun
+CATEGORIES:Breakfast
+DESCRIPTION:🧇 Apple Cinnamon Frudel: Wheat\, Soy\, Egg\, Milk\n🧇 Cho
+ colate Swirl: Wheat\, Soy\, Egg\, Milk
+TRANSP:TRANSPARENT
+URL:https://www.lasdschools.org/menus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast Fri Dec 18: 🧇 Apple Cinnamon Frudel · 🧇 Choco
+ late Swirl
+TRIGGER:-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Breakfast Fri Dec 18: 🧇 Apple Cinnamon Frudel · 🧇 Choco
+ late Swirl
+TRIGGER:PT7H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🍽️ Cheese Pizza · 🍽️ Vegan Red Beans & Rice 🥗
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+DTSTAMP:20261124T020602Z
+UID:2026-12-18-l@lasd-menu.swamisun
+CATEGORIES:Lunch
+DESCRIPTION:🍽️ Cheese Pizza: Wheat\, Soy\, Milk\, Tomato\n🍽️ Veg
+ an Red Beans & Rice 🥗: Tomato
+TRANSP:TRANSPARENT
+URL:https://www.lasdschools.org/menus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunch Fri Dec 18: 🍽️ Cheese Pizza · 🍽️ Vegan Red Be
+ ans & Rice 🥗
+TRIGGER:-PT3H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lunch Fri Dec 18: 🍽️ Cheese Pizza · 🍽️ Vegan Red Be
+ ans & Rice 🥗
 TRIGGER:PT7H
 END:VALARM
 END:VEVENT
